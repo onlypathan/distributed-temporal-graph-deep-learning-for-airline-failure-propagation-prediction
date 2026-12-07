@@ -32,7 +32,6 @@
   <img src="https://img.shields.io/badge/XGBoost-189FDD?style=for-the-badge">
   <img src="https://img.shields.io/badge/Spark_RDD-E25A1C?style=for-the-badge">
   <img src="https://img.shields.io/badge/PySpark-D35400?style=for-the-badge">
-  <br>
   <img src="https://img.shields.io/badge/Big_Data-006699?style=for-the-badge">
   <img src="https://img.shields.io/badge/Distributed_Systems-34495E?style=for-the-badge">
   <img src="https://img.shields.io/badge/HPC-2C3E50?style=for-the-badge">
