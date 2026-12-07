@@ -16,7 +16,7 @@ This project investigates system-wide airline disruptions using daily directed a
 - Label disruption days using total delay above the 90th percentile, cancellation rate above 5%, or at least 20% of airports experiencing high delay.
 - Simulate cascading delays and train conventional and graph-based models.
 
-![Pipeline](images/pipeline.png)
+![Pipeline](images/Airline-Disruption-Prediction-Pipeline-2.webp)
 
 ## Model Architecture
 
