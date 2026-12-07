@@ -1,4 +1,4 @@
-# Airline Network Disruption Prediction Using Temporal Graph Deep Learning
+<p align="center"> # Airline Network Disruption Prediction Using Temporal Graph Deep Learning</p>
 
 <p align="center">
   <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white">
