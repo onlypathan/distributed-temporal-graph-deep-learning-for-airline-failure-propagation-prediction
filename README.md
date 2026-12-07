@@ -58,7 +58,9 @@ These values are transcribed from the final report, not independently reproduced
   <img src="images/model_comparison.png" width="49%" valign="middle" align="middle"><img src="images/roc_curve.png" width="49%" valign="middle" align="middle">
 </p>
 
-![Confusion matrix](images/confusion_matrix.png)
+<p align="center">
+  <img src="images/confusion_matrix.png" width="50%">
+</p>
 
 ## Cascade Simulation
 
