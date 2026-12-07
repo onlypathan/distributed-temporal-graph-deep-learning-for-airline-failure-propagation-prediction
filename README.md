@@ -36,7 +36,6 @@
   <img src="https://img.shields.io/badge/Big_Data-006699?style=for-the-badge">
   <img src="https://img.shields.io/badge/Distributed_Systems-34495E?style=for-the-badge">
   <img src="https://img.shields.io/badge/HPC-2C3E50?style=for-the-badge">
-  <br>
   <img src="https://img.shields.io/badge/Deep_Learning-673AB7?style=for-the-badge">
   <img src="https://img.shields.io/badge/Machine_Learning-00897B?style=for-the-badge">
   <img src="https://img.shields.io/badge/Data_Engineering-00796B?style=for-the-badge">
