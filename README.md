@@ -40,6 +40,28 @@
   <img src="https://img.shields.io/badge/Data_Engineering-00796B?style=for-the-badge">
 </p>
 
+
+<div align="left">
+  <span style="background:#3776AB;color:white;border-radius:12px;padding:8px 16px;">Python</span>
+  <span style="background:#E25A1C;color:white;border-radius:12px;padding:8px 16px;">Apache Spark</span>
+  <span style="background:#967500;color:white;border-radius:12px;padding:8px 16px;">Hadoop</span>
+  <span style="background:#486581;color:white;border-radius:12px;padding:8px 16px;">HDFS</span>
+  <span style="background:#1685B5;color:white;border-radius:12px;padding:8px 16px;">Apache Parquet</span>
+  <span style="background:#003B57;color:white;border-radius:12px;padding:8px 16px;">SQLite</span>
+  <span style="background:#EE4C2C;color:white;border-radius:12px;padding:8px 16px;">PyTorch</span>
+  <span style="background:#168579;color:white;border-radius:12px;padding:8px 16px;">GraphSAGE</span>
+  <span style="background:#7952B3;color:white;border-radius:12px;padding:8px 16px;">LSTM</span>
+  <span style="background:#006699;color:white;border-radius:12px;padding:8px 16px;">Big Data</span>
+  <span style="background:#34495E;color:white;border-radius:12px;padding:8px 16px;">Distributed Systems</span>
+  <span style="background:#E25A1C;color:white;border-radius:12px;padding:8px 16px;">Spark RDD</span>
+  <span style="background:#189FDD;color:white;border-radius:12px;padding:8px 16px;">XGBoost</span>
+  <span style="background:#673AB7;color:white;border-radius:12px;padding:8px 16px;">Deep Learning</span>
+  <span style="background:#00897B;color:white;border-radius:12px;padding:8px 16px;">Machine Learning</span>
+  <span style="background:#D35400;color:white;border-radius:12px;padding:8px 16px;">PySpark</span>
+  <span style="background:#2C3E50;color:white;border-radius:12px;padding:8px 16px;">HPC</span>
+  <span style="background:#00796B;color:white;border-radius:12px;padding:8px 16px;">Data Engineering</span>
+</div>
+
 **Project Lead:** Rizwan Ahasan Pathan  
 **Team:** Sangwoo Choi, Junhyeon Song, Romee Stephens  
 **Source:** Final Report — [Final Report](final-report.pdf)
