@@ -57,10 +57,10 @@ These values are transcribed from the final report, not independently reproduced
 <div align="center">
 <table width="100%">
   <tr>
-    <td width="50%" align="center" valign="top">
+    <td width="50%" align="center" valign="middle">
       <img src="images/model_comparison.png" width="100%">
     </td>
-    <td width="50%" align="center" valign="top">
+    <td width="50%" align="center" valign="middle">
       <img src="images/roc_curve.png" width="100%">
     </td>
   </tr>
