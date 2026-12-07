@@ -1,27 +1,65 @@
 # Airline Network Disruption Prediction Using Temporal Graph Deep Learning
 
 
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![Apache Spark](https://img.shields.io/badge/Apache_Spark-E25A1C?style=flat-square&logo=apachespark&logoColor=white)
+![Hadoop](https://img.shields.io/badge/Hadoop-967500?style=flat-square&logo=apachehadoop&logoColor=white)
+![HDFS](https://img.shields.io/badge/HDFS-486581?style=flat-square)
+![Apache Parquet](https://img.shields.io/badge/Apache_Parquet-1685B5?style=flat-square&logo=apacheparquet&logoColor=white)
+![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white)
+![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)
+![GraphSAGE](https://img.shields.io/badge/GraphSAGE-168579?style=flat-square)
+![LSTM](https://img.shields.io/badge/LSTM-7952B3?style=flat-square)
+![Big Data](https://img.shields.io/badge/Big_Data-006699?style=flat-square)
+![Distributed Systems](https://img.shields.io/badge/Distributed_Systems-34495E?style=flat-square)
+![Spark RDD](https://img.shields.io/badge/Spark_RDD-E25A1C?style=flat-square)
+![XGBoost](https://img.shields.io/badge/XGBoost-189FDD?style=flat-square)
+![Deep Learning](https://img.shields.io/badge/Deep_Learning-673AB7?style=flat-square)
+![Machine Learning](https://img.shields.io/badge/Machine_Learning-00897B?style=flat-square)
+![PySpark](https://img.shields.io/badge/PySpark-D35400?style=flat-square)
+![HPC](https://img.shields.io/badge/HPC-2C3E50?style=flat-square)
+![Data Engineering](https://img.shields.io/badge/Data_Engineering-00796B?style=flat-square)
 
-<div align="left">
-  <span style="background:#3776AB;color:white;border-radius:12px;padding:8px 16px;">Python</span>
-  <span style="background:#E25A1C;color:white;border-radius:12px;padding:8px 16px;">Apache Spark</span>
-  <span style="background:#967500;color:white;border-radius:12px;padding:8px 16px;">Hadoop</span>
-  <span style="background:#486581;color:white;border-radius:12px;padding:8px 16px;">HDFS</span>
-  <span style="background:#1685B5;color:white;border-radius:12px;padding:8px 16px;">Apache Parquet</span>
-  <span style="background:#003B57;color:white;border-radius:12px;padding:8px 16px;">SQLite</span>
-  <span style="background:#EE4C2C;color:white;border-radius:12px;padding:8px 16px;">PyTorch</span>
-  <span style="background:#168579;color:white;border-radius:12px;padding:8px 16px;">GraphSAGE</span>
-  <span style="background:#7952B3;color:white;border-radius:12px;padding:8px 16px;">LSTM</span>
-  <span style="background:#006699;color:white;border-radius:12px;padding:8px 16px;">Big Data</span>
-  <span style="background:#34495E;color:white;border-radius:12px;padding:8px 16px;">Distributed Systems</span>
-  <span style="background:#E25A1C;color:white;border-radius:12px;padding:8px 16px;">Spark RDD</span>
-  <span style="background:#189FDD;color:white;border-radius:12px;padding:8px 16px;">XGBoost</span>
-  <span style="background:#673AB7;color:white;border-radius:12px;padding:8px 16px;">Deep Learning</span>
-  <span style="background:#00897B;color:white;border-radius:12px;padding:8px 16px;">Machine Learning</span>
-  <span style="background:#D35400;color:white;border-radius:12px;padding:8px 16px;">PySpark</span>
-  <span style="background:#2C3E50;color:white;border-radius:12px;padding:8px 16px;">HPC</span>
-  <span style="background:#00796B;color:white;border-radius:12px;padding:8px 16px;">Data Engineering</span>
-</div>
+<p align="center">
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white">
+  <img src="https://img.shields.io/badge/Apache_Spark-E25A1C?style=for-the-badge&logo=apachespark&logoColor=white">
+  <img src="https://img.shields.io/badge/Hadoop-967500?style=for-the-badge&logo=apachehadoop&logoColor=white">
+  <img src="https://img.shields.io/badge/HDFS-486581?style=for-the-badge">
+  <img src="https://img.shields.io/badge/Apache_Parquet-1685B5?style=for-the-badge&logo=apacheparquet&logoColor=white">
+  <img src="https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white">
+  <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white">
+  <img src="https://img.shields.io/badge/GraphSAGE-168579?style=for-the-badge">
+  <img src="https://img.shields.io/badge/LSTM-7952B3?style=for-the-badge">
+  <img src="https://img.shields.io/badge/XGBoost-189FDD?style=for-the-badge">
+  <img src="https://img.shields.io/badge/Spark_RDD-E25A1C?style=for-the-badge">
+  <img src="https://img.shields.io/badge/PySpark-D35400?style=for-the-badge">
+  <img src="https://img.shields.io/badge/Big_Data-006699?style=for-the-badge">
+  <img src="https://img.shields.io/badge/Distributed_Systems-34495E?style=for-the-badge">
+  <img src="https://img.shields.io/badge/HPC-2C3E50?style=for-the-badge">
+  <img src="https://img.shields.io/badge/Deep_Learning-673AB7?style=for-the-badge">
+  <img src="https://img.shields.io/badge/Machine_Learning-00897B?style=for-the-badge">
+  <img src="https://img.shields.io/badge/Data_Engineering-00796B?style=for-the-badge">
+</p>
+<p align="left">
+  <img src="https://img.shields.io/badge/Python-3776AB?style=flat" height="28">
+  <img src="https://img.shields.io/badge/Apache_Spark-E25A1C?style=flat" height="28">
+  <img src="https://img.shields.io/badge/Hadoop-967500?style=flat" height="28">
+  <img src="https://img.shields.io/badge/HDFS-486581?style=flat" height="28">
+  <img src="https://img.shields.io/badge/Apache_Parquet-1685B5?style=flat" height="28">
+  <img src="https://img.shields.io/badge/SQLite-003B57?style=flat" height="28">
+  <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=flat" height="28">
+  <img src="https://img.shields.io/badge/GraphSAGE-168579?style=flat" height="28">
+  <img src="https://img.shields.io/badge/LSTM-7952B3?style=flat" height="28">
+  <img src="https://img.shields.io/badge/Big_Data-006699?style=flat" height="28">
+  <img src="https://img.shields.io/badge/Distributed_Systems-34495E?style=flat" height="28">
+  <img src="https://img.shields.io/badge/Spark_RDD-E25A1C?style=flat" height="28">
+  <img src="https://img.shields.io/badge/XGBoost-189FDD?style=flat" height="28">
+  <img src="https://img.shields.io/badge/Deep_Learning-673AB7?style=flat" height="28">
+  <img src="https://img.shields.io/badge/Machine_Learning-00897B?style=flat" height="28">
+  <img src="https://img.shields.io/badge/PySpark-D35400?style=flat" height="28">
+  <img src="https://img.shields.io/badge/HPC-2C3E50?style=flat" height="28">
+  <img src="https://img.shields.io/badge/Data_Engineering-00796B?style=flat" height="28">
+</p>
 
 **Project Lead:** Rizwan Ahasan Pathan  
 **Team:** Sangwoo Choi, Junhyeon Song, Romee Stephens  
