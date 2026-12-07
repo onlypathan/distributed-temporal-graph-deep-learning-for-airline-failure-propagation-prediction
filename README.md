@@ -26,7 +26,6 @@
   <img src="https://img.shields.io/badge/HDFS-486581?style=for-the-badge">
   <img src="https://img.shields.io/badge/Apache_Parquet-1685B5?style=for-the-badge&logo=apacheparquet&logoColor=white">
   <img src="https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white">
-  <br>
   <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white">
   <img src="https://img.shields.io/badge/GraphSAGE-168579?style=for-the-badge">
   <img src="https://img.shields.io/badge/LSTM-7952B3?style=for-the-badge">
