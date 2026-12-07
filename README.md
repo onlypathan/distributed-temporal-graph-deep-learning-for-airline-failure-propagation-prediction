@@ -54,18 +54,9 @@ These values are transcribed from the final report, not independently reproduced
 </table>
 </div>
 
-<div align="center">
-<table width="100%" border="0">
-  <tr>
-    <td width="50%" align="center" valign="middle">
-      <img src="images/model_comparison.png" width="100%">
-    </td>
-    <td width="50%" align="center" valign="middle">
-      <img src="images/roc_curve.png" width="100%">
-    </td>
-  </tr>
-</table>
-</div>
+<p align="center">
+  <img src="images/model_comparison.png" width="49%" valign="middle" align="middle"><img src="images/roc_curve.png" width="49%" valign="middle" align="middle">
+</p>
 
 ![Confusion matrix](images/confusion_matrix.png)
 
