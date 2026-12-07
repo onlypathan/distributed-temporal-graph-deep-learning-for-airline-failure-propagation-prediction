@@ -55,8 +55,8 @@ These values are transcribed from the final report, not independently reproduced
 </div>
 
 <p align="center">
-  <img src="images/model_comparison.png" width="48%" />
-  <img src="images/roc_curve.png" width="48%" />
+  <img src="images/model_comparison.png" height="250" />
+  <img src="images/roc_curve.png" height="250" />
 </p>
 
 ![Confusion matrix](images/confusion_matrix.png)
