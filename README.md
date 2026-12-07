@@ -55,13 +55,13 @@ These values are transcribed from the final report, not independently reproduced
 </div>
 
 <div align="center">
-<table>
+<table width="100%">
   <tr>
-    <td align="center" valign="middle">
-      <img src="images/model_comparison.png" height="210">
+    <td width="50%" align="center" valign="top">
+      <img src="images/model_comparison.png" width="100%">
     </td>
-    <td align="center" valign="middle">
-      <img src="images/roc_curve.png" height="210">
+    <td width="50%" align="center" valign="top">
+      <img src="images/roc_curve.png" width="100%">
     </td>
   </tr>
 </table>
