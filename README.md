@@ -54,10 +54,18 @@ These values are transcribed from the final report, not independently reproduced
 </table>
 </div>
 
-<p align="center">
-  <img src="images/model_comparison.png" height="250" />
-  <img src="images/roc_curve.png" height="250" />
-</p>
+<div align="center">
+<table>
+  <tr>
+    <td align="center" valign="middle">
+      <img src="images/model_comparison.png" height="210">
+    </td>
+    <td align="center" valign="middle">
+      <img src="images/roc_curve.png" height="210">
+    </td>
+  </tr>
+</table>
+</div>
 
 ![Confusion matrix](images/confusion_matrix.png)
 
