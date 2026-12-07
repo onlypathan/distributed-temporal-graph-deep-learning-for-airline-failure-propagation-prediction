@@ -75,7 +75,7 @@ Delay shocks are simulated across connected airports to investigate network-wide
 - `src/`: all seven final Python scripts, including configuration.
 - `notebooks/`: all four final preprocessing notebooks.
 - `images/`: five figures extracted directly from the final report.
-- `docs/`: original final project report.
+- `/`: original final project report.
 
 ## Installation and Usage
 
