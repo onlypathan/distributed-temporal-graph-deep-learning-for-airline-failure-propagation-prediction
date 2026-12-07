@@ -25,13 +25,13 @@ GraphSAGE learns airport representations from neighboring nodes. Global mean poo
 ## Reported Results
 
 These values are transcribed from the final report, not independently reproduced.
-
+<div align="center">
 | Model (report terminology) | ROC-AUC | Precision | Recall |
 |---|---:|---:|---:|
 | Logistic Regression | 0.7057 | 0.8675 | 0.1978 |
 | XGBoost | — | 0.5056 | 0.9835 |
 | GraphSAGE–LSTM | ~0.835 | — | — |
-
+</div>
 ![Model comparison](images/model_comparison.png)
 
 ![ROC curve](images/roc_curve.png)
