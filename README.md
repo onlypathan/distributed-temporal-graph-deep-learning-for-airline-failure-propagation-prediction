@@ -1,6 +1,6 @@
 # Airline Network Disruption Prediction Using Temporal Graph Deep Learning
 
-
+<p align="center">
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
 ![Apache Spark](https://img.shields.io/badge/Apache_Spark-E25A1C?style=flat-square&logo=apachespark&logoColor=white)
 ![Hadoop](https://img.shields.io/badge/Hadoop-967500?style=flat-square&logo=apachehadoop&logoColor=white)
@@ -19,29 +19,9 @@
 ![PySpark](https://img.shields.io/badge/PySpark-D35400?style=flat-square)
 ![HPC](https://img.shields.io/badge/HPC-2C3E50?style=flat-square)
 ![Data Engineering](https://img.shields.io/badge/Data_Engineering-00796B?style=flat-square)
-
-
-
-<p align="left">
-  <img src="https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white" height="28">
-  <img src="https://img.shields.io/badge/Apache_Spark-E25A1C?style=flat&logo=apachespark&logoColor=white" height="28">
-  <img src="https://img.shields.io/badge/Hadoop-967500?style=flat&logo=apachehadoop&logoColor=white" height="28">
-  <img src="https://img.shields.io/badge/HDFS-486581?style=flat&logo=apachehadoop&logoColor=white" height="28">
-  <img src="https://img.shields.io/badge/Apache_Parquet-1685B5?style=flat&logo=apacheparquet&logoColor=white" height="28">
-  <img src="https://img.shields.io/badge/SQLite-003B57?style=flat&logo=sqlite&logoColor=white" height="28">
-  <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=flat&logo=pytorch&logoColor=white" height="28">
-  <img src="https://img.shields.io/badge/GraphSAGE-168579?style=flat" height="28">
-  <img src="https://img.shields.io/badge/LSTM-7952B3?style=flat" height="28">
-  <img src="https://img.shields.io/badge/Big_Data-006699?style=flat" height="28">
-  <img src="https://img.shields.io/badge/Distributed_Systems-34495E?style=flat" height="28">
-  <img src="https://img.shields.io/badge/Spark_RDD-E25A1C?style=flat&logo=apachespark&logoColor=white" height="28">
-  <img src="https://img.shields.io/badge/XGBoost-189FDD?style=flat" height="28">
-  <img src="https://img.shields.io/badge/Deep_Learning-673AB7?style=flat" height="28">
-  <img src="https://img.shields.io/badge/Machine_Learning-00897B?style=flat" height="28">
-  <img src="https://img.shields.io/badge/PySpark-D35400?style=flat&logo=apachespark&logoColor=white" height="28">
-  <img src="https://img.shields.io/badge/HPC-2C3E50?style=flat" height="28">
-  <img src="https://img.shields.io/badge/Data_Engineering-00796B?style=flat" height="28">
 </p>
+
+
 
 **Project Lead:** Rizwan Ahasan Pathan  
 **Team:** Sangwoo Choi, Junhyeon Song, Romee Stephens  
