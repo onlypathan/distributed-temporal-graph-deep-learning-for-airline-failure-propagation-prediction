@@ -55,7 +55,7 @@ These values are transcribed from the final report, not independently reproduced
 </div>
 
 <div align="center">
-<table width="100%">
+<table width="100%" border="0">
   <tr>
     <td width="50%" align="center" valign="middle">
       <img src="images/model_comparison.png" width="100%">
