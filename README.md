@@ -1,6 +1,6 @@
 # Airline Network Disruption Prediction Using Temporal Graph Deep Learning
 
-<p align="center">
+<div align="center">
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
 ![Apache Spark](https://img.shields.io/badge/Apache_Spark-E25A1C?style=flat-square&logo=apachespark&logoColor=white)
 ![Hadoop](https://img.shields.io/badge/Hadoop-967500?style=flat-square&logo=apachehadoop&logoColor=white)
@@ -19,7 +19,7 @@
 ![PySpark](https://img.shields.io/badge/PySpark-D35400?style=flat-square)
 ![HPC](https://img.shields.io/badge/HPC-2C3E50?style=flat-square)
 ![Data Engineering](https://img.shields.io/badge/Data_Engineering-00796B?style=flat-square)
-</p>
+</div>
 
 
 
