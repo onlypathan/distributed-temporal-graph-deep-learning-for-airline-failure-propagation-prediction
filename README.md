@@ -66,7 +66,9 @@ These values are transcribed from the final report, not independently reproduced
 
 Delay shocks are simulated across connected airports to investigate network-wide propagation.
 
-![Cascade visualization](images/cascade_visualization.png)
+<p align="center">
+  <img src="images/cascade_visualization.png" width="70%">
+</p>
 
 ## Repository Structure
 
